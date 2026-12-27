@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-27T05:03:18.780Z",
-  "total_news_count": 674,
+  "last_updated": "2026-12-27T06:03:07.845Z",
+  "total_news_count": 671,
   "news": [
     {
       "Ticker": "2454.TW",
@@ -8767,48 +8767,6 @@
       "Keywords": "台股, 法人賣超, 籌碼流向, 權值股, 市場動能",
       "Related_Score": 5,
       "Sentiment_Score": -1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-27",
-      "Time": "14:00:00",
-      "Source": "經濟日報",
-      "Title": "台積電拉尾盤　台股選前量縮收漲156點",
-      "URL": "https://money.udn.com/money/story/5607/9905817?from=edn_search_result",
-      "Content": "中 ...",
-      "Language": "zh",
-      "AI_Summary": "• 台股選前交易清淡，在台積電拉尾盤助攻下，終場收漲156.27點，成交值萎縮至6,660.69億元。\n• 台積電上漲35元，收在2,180元，漲幅1.63%。\n• 聯發科、聯電下跌，但台達電、鴻海、日月光投控等收紅。\n• 低軌衛星概念股表現搶眼，多檔個股漲停。",
-      "Keywords": "台股, 選前觀望, 台積電, 權值股, 低軌衛星",
-      "Related_Score": 5,
-      "Sentiment_Score": 1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-27",
-      "Time": "13:58:00",
-      "Source": "經濟日報",
-      "Title": "台股收盤／上漲156.27點收39,308.08點 台積電收2,180元漲1.63%",
-      "URL": "https://money.udn.com/money/story/12509/9905811?from=edn_search_result",
-      "Content": "經濟日 ...",
-      "Language": "zh",
-      "AI_Summary": "• 台股27日震盪走高，終場收在39,308.08點，上漲156.27點，成交量6,661億元。\n• 權值股台積電終場收2,180元，上漲35元，漲幅1.63%。\n• 半導體類股上漲1.08%，但金融、電子組件等類股表現疲弱。\n• 電子權值股走勢分歧，台達電、鴻海上漲，聯發科、大立光下跌。",
-      "Keywords": "台股, 加權指數, 台積電, 半導體類股, 個股表現",
-      "Related_Score": 5,
-      "Sentiment_Score": 1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-27",
-      "Time": "13:40:00",
-      "Source": "經濟日報",
-      "Title": "台積電尾盤爆量萬餘張收高35元 台股收漲156點",
-      "URL": "https://money.udn.com/money/story/5607/9905754?from=edn_search_result",
-      "Content": "經濟日報 ...",
-      "Language": "zh",
-      "AI_Summary": "• 台股27日收盤上漲156.27點，終場以39,308.08點作收，成交量6,661億元。\n• 台積電收盤價2,180元，上漲35元，漲幅1.63%，尾盤爆量萬餘張買單拉抬大盤。\n• 盤中低軌衛星族群表現強勢，AI相關權值股陷入整理。\n• 群益投顧認為，隨輝達事件進入尾聲，台灣供應鏈營運疑慮降低，台股短線可偏多操作。",
-      "Keywords": "台股, 台積電, 權值股, 低軌衛星, 市場展望",
-      "Related_Score": 5,
-      "Sentiment_Score": 1
     }
   ]
 }
