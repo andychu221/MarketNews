@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-30T04:03:34.748Z",
-  "total_news_count": 702,
+  "last_updated": "2026-12-30T05:03:43.425Z",
+  "total_news_count": 701,
   "news": [
+    {
+      "Ticker": "2330.TW",
+      "Date": "2026-12-30",
+      "Time": "12:14:00",
+      "Source": "經濟日報",
+      "Title": "台積電資本支出料高於預期 Wedbush 看好 AI 晶片需求可望延續至2028年",
+      "URL": "https://money.udn.com/money/story/123398/9970585?from=edn_search_result",
+      "Content": "經濟日報 編譯劉忠勇／綜合外電\n\nAI重點 傳出台積電2027年資本支出上看800億美元，顯示AI需求仍然強勁。 Wedbush認為該規模高於市場預估，有助支撐2027至2028年半導體需求。 台積電ADR本季跌近25%，法說會將成檢視擴產與需求展望焦點。",
+      "Language": "zh"
+    },
     {
       "Ticker": "2330.TW",
       "Date": "2026-12-30",
@@ -9037,34 +9047,6 @@
       "Keywords": "零股交易, ETF成交, 權值股表現",
       "Related_Score": 3,
       "Sentiment_Score": 0
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-30",
-      "Time": "13:03:00",
-      "Source": "經濟日報",
-      "Title": "台積電領軍 台股大漲收復4萬點及月線 法人：利空變數逐步淡化",
-      "URL": "https://money.udn.com/money/story/5607/9910652?from=edn_search_result",
-      "Content": "經濟日 ...",
-      "Language": "zh",
-      "AI_Summary": "• 美股上周五全數上漲，帶動台股30日開高走高，收復年線、4萬點及月線關卡。\n• 台積電盤中最高上漲115元至2,295元，領軍大盤上攻。\n• 法人預期指數反彈走勢延續，建議加碼AI趨勢受惠、營運展望樂觀與法人加碼股。\n• 可留意AI伺服器、低軌衛星及半導體股。",
-      "Keywords": "盤勢反彈, 權值股領軍, AI趨勢股, 投資策略",
-      "Related_Score": 4,
-      "Sentiment_Score": 1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-30",
-      "Time": "13:00:00",
-      "Source": "經濟日報",
-      "Title": "台股盤中大漲1900點收復月線　台積電勁揚115元",
-      "URL": "https://money.udn.com/money/story/5607/9910640?from=edn_search_result",
-      "Content": "中 ...",
-      "Language": "zh",
-      "AI_Summary": "• 台股今天午盤過後持續走強，最高觸及41208.27點，大漲1900.19點。\n• 指數守穩年線約39705點和4萬點之上，並收復月線約40673點。\n• 權值龍頭台積電午盤最高2295元，漲115元，漲幅5.27%。",
-      "Keywords": "盤勢上漲, 權值股表現, 技術指標",
-      "Related_Score": 3,
-      "Sentiment_Score": 1
     }
   ]
 }
