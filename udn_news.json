@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-30T19:03:18.683Z",
-  "total_news_count": 705,
+  "last_updated": "2026-12-30T20:03:09.997Z",
+  "total_news_count": 706,
   "news": [
+    {
+      "Ticker": "2330.TW",
+      "Date": "2026-12-31",
+      "Time": "03:16:00",
+      "Source": "經濟日報",
+      "Title": "台積電傳遭勒索軟體盯上",
+      "URL": "https://money.udn.com/money/story/5612/9971943?from=edn_search_result",
+      "Content": "經濟日報 編譯陳律安／綜合外電\n\n勒索軟體集團The Gentlemen於28日將台積電 （2330） 及另外七家科技業者，列入資料外洩名單，並在旗下網站設置約十天的倒數計時器，揚言期限一到就會公開相關資料，但迄今未提出任何入侵台積電系統的證據。\n\n法國資安情報網站French Breaches報導，日月光 （3711） 與矽品精密這兩家台廠也遭點名，其他企業包括超微（AMD）、IBM、艾克爾國際科技（Amkor Technology）、艾邁斯歐司朗（ams OSRAM）及威世（Vishay），涵蓋晶片設計、封裝測試及關鍵零組件等領域。\n\nThe Gentlemen在貼文中列出各家企業沿革及高階主管等公開資訊，卻未說明聲稱竊取的資料數量或類型，也未提供任何下載連結。\n\n台積電迄今尚未公開證實這起資安事件，目前也沒有跡象顯示晶片生產或客戶資料受到影響。French Breaches指出，多家企業同時遭到駭客點名，並不足以證明半導體供應鏈遭到同一波網路攻擊。\n\nThe Gentlemen先前也曾將輝達及英特爾列入名單。輝達表示，並無跡象顯示駭客掌握客戶或員工的資料。",
+      "Language": "zh"
+    },
     {
       "Ticker": "2454.TW",
       "Date": "2026-12-31",
