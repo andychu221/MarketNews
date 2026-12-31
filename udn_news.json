@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T14:03:54.408Z",
-  "total_news_count": 695,
+  "last_updated": "2026-12-31T15:03:20.763Z",
+  "total_news_count": 693,
   "news": [
     {
       "Ticker": "2330.TW",
@@ -9021,34 +9021,6 @@
       "Language": "zh",
       "AI_Summary": "• 股期雙市昨日持續同步反彈，現貨指數漲420點，收41,540點；台指期則漲292點至41,542點。\n• 隨著指數走高，前波套牢賣壓將陸續浮現，後續可留意42,000點附近賣壓消化進度，台積電能否延續領頭羊的角色。\n• 三大法人在集中市場買超257.31億元；台指期淨空單增加392口至8,162口，外資淨空單增加601口至110,584口，續創歷史新高。\n• 資金在電子次產業間快速輪動，台積電昨日以2,280元收平盤，指數漲幅主要由欣興、南亞科、台光電及聯發科貢獻。\n• 本周仍須留意輝達執行長黃仁勳赴美國國會接受質詢，以及即將公布的美國非農就業數據。",
       "Keywords": "台股, 台指期, 賣壓, 外資, 台積電, 聯發科",
-      "Related_Score": 5,
-      "Sentiment_Score": -1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-12-01",
-      "Time": "22:53:00",
-      "Source": "經濟日報",
-      "Title": "美股早盤／輝達 GTC 盛會好消息連發 費半漲逾2% 市場關注黃仁勳",
-      "URL": "https://money.udn.com/money/story/123398/9914121?from=edn_search_result",
-      "Content": "經濟日報 編譯 ...",
-      "Language": "zh",
-      "AI_Summary": "• 在AI交易度過動盪的11月後，美股四大指數在1日早盤全面上漲。\n• 市場緊盯黃仁勳出席長達七小時的眾院閉門會議。\n• 輝達在GTC DC宣布多項重磅消息，包括開發專為外太空設計的AI運算平台，計劃與台積電、鴻海等夥伴在美國生產價值高達5,000億美元的AI基礎設施。\n• 輝達和Cerebras Systems展開長達多年的戰略合作，Cerebras股價1日早盤暴漲20%。\n• 費城半導體指數揚升2.7%，台積電ADR漲2%。",
-      "Keywords": "美股, AI, 輝達, 台積電, 鴻海, GTC DC",
-      "Related_Score": 5,
-      "Sentiment_Score": 1
-    },
-    {
-      "Ticker": "2454.TW",
-      "Date": "2026-12-01",
-      "Time": "22:23:00",
-      "Source": "經濟日報",
-      "Title": "輝達霸權拉警報！2027年 AI 加速器市占恐剩33% Google 急追",
-      "URL": "https://money.udn.com/money/story/5612/9914099?from=edn_search_result",
-      "Content": "經 ...",
-      "Language": "zh",
-      "AI_Summary": "• 2027年AI資料中心晶片版圖動盪，輝達（NVIDIA）受CSP業者用自研晶片及美國政府管制衝擊，中國市場遭防堵，AI加速器市占率恐跌破35%。\n• Google在高階AI伺服器CPU市占率超越輝達衝第一，鴻海新切入其機櫃組裝受惠。\n• AMD伺服器CPU營收預期超越Intel，緯穎跟緯創擔綱主要供應商。\n• DIGITIMES分析師翁書婷已下修輝達2027年GPU出貨50萬顆，銷售成長率從18.2%降至11.7%。\n• Google自行研發ARM架構的處理器（Axion系列），在高階伺服器CPU市占率衝至37.1%，微幅超越輝達。",
-      "Keywords": "輝達, AI加速器, 市占率, Google, AMD, ASIC",
       "Related_Score": 5,
       "Sentiment_Score": -1
     }
