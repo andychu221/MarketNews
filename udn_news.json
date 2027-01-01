@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T15:03:32.201Z",
-  "total_news_count": 667,
+  "last_updated": "2027-01-01T16:04:03.664Z",
+  "total_news_count": 666,
   "news": [
     {
       "Ticker": "2330.TW",
@@ -8665,20 +8665,6 @@
       "Keywords": "政治人物動態, 企業領袖, 公共事務, 供應鏈合作, AI 產業",
       "Related_Score": 5,
       "Sentiment_Score": 1
-    },
-    {
-      "Ticker": "2454.TW",
-      "Date": "2026-12-02",
-      "Time": "23:05:00",
-      "Source": "經濟日報",
-      "Title": "台指期 外資減碼空單",
-      "URL": "https://money.udn.com/money/story/11112/9916463?from=edn_search_result",
-      "Content": "經濟日報 記者周 ...",
-      "Language": "zh",
-      "AI_Summary": "• 台股昨日受美股半導體上漲激勵，早盤大漲逾1100點，但隨後獲利了結賣壓湧現，指數由紅翻黑，顯示上檔賣壓沉重。\n• 台指期淨部位方面，三大法人淨空單減少395口至7,767口，其中外資淨空單減少2,509口。\n• 外資現貨賣超、期貨淨空單縮減，自營商投信選擇權部位保守。\n• 整體籌碼面呈現保守，技術面上台股多空月線震盪拉鋸，但多方缺口未被跌破下，短線拉回仍可樂觀看待。",
-      "Keywords": "台股, 期貨, 外資, 籌碼面, 技術面",
-      "Related_Score": 3,
-      "Sentiment_Score": 0
     }
   ]
 }
