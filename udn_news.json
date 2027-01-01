@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T19:03:23.085Z",
-  "total_news_count": 666,
+  "last_updated": "2027-01-01T20:03:20.744Z",
+  "total_news_count": 665,
   "news": [
     {
       "Ticker": "2330.TW",
@@ -8651,20 +8651,6 @@
       "Keywords": "ADR 表現, 期貨走勢, 半導體指數, 權值股修正, 市場情緒",
       "Related_Score": 4,
       "Sentiment_Score": -1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-12-03",
-      "Time": "03:36:00",
-      "Source": "經濟日報",
-      "Title": "台積電動土典禮　美媒：川普與黃仁勳擬同台亮相",
-      "URL": "https://money.udn.com/money/story/5599/9916856?from=edn_search_result",
-      "Content": "中央社 華 ...",
-      "Language": "zh",
-      "AI_Summary": "• 美國媒體報導，美國總統川普與輝達執行長黃仁勳考慮於 12 月 4 日同台出席台積電擴廠動土典禮。\n• 兩人是否同台或私下會面，取決於黃仁勳 12 月 3 日的參議院聽證會結果。\n• 川普曾為黃仁勳辯護，稱其為「天才」，並認為其在 AI 競賽中扮演核心角色。\n• 若同台，將代表川普公開力挺身陷爭議的黃仁勳。",
-      "Keywords": "政治人物動態, 企業領袖, 公共事務, 供應鏈合作, AI 產業",
-      "Related_Score": 5,
-      "Sentiment_Score": 1
     }
   ]
 }
