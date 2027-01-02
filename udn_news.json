@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-02T10:03:16.452Z",
-  "total_news_count": 650,
+  "last_updated": "2027-01-02T11:03:15.661Z",
+  "total_news_count": 648,
   "news": [
     {
       "Ticker": "2330.TW",
@@ -8441,30 +8441,6 @@
       "Keywords": "半導體材料, 擴產計畫, CMP 研磨液, 顯影液, 供應鏈在地化",
       "Related_Score": 5,
       "Sentiment_Score": 2
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-12-03",
-      "Time": "18:23:00",
-      "Source": "經濟日報",
-      "Title": "100元就有機會抱走台積電股票！萊爾富羊年發財卡開賣、祭三重好康",
-      "URL": "https://money.udn.com/money/story/122328/9918604?from=edn_search_result",
-      "Content": "經濟日報 記者 ...",
-      "Language": "zh",
-      "AI_Summary": "• 萊爾富推出「羊年發財卡」，售價 100 元，限量 100 萬張，有機會抽中台積電股票 10 股。\n• 開卡即可抽獎，共 300 名，另有 iPhone、機票、黃金等好禮。\n• 序號登錄有機會抽中台積電股票 1 張。\n• 發財卡內含 3 項免費商品兌換。",
-      "Keywords": "促銷活動, 抽獎, 聯名商品, 零售通路, 品牌行銷",
-      "Related_Score": 2,
-      "Sentiment_Score": 0
-    },
-    {
-      "Ticker": "2454.TW, 2330.TW",
-      "Date": "2026-12-03",
-      "Time": "18:18:00",
-      "Source": "經濟日報",
-      "Title": "Ayar Labs與聯發科於台積電COUPE平台完成多款光學引擎設計定案",
-      "URL": "https://money.udn.com/money/story/5612/9918591?from=edn_search_result",
-      "Content": "聯合報 記者簡永祥／台北即時報導\n\nAyar Labs與聯發科技今日共同宣布，成功完成多款以台積電COUPE™ （Compact Universal Photonic Engine）平台開發之光學引擎的設計定案，此為邁向首批晶片（first silicon）送樣客戶評估的關鍵里程碑。此系列產品橫跨多代光學運算互連多源協議（Optical Compute Interconnect Multi-Source Agreement，OCI-MSA）規範，並包含單波長200 Gbps規格，為客製化AI晶片在可高量產的製造平台上，提供多種光學介面選擇。\n\n聯發科共同營運長暨財務長顧大為表示，隨著AI資料中心對頻寬與電力需求達到前所未有的規模，近封裝光學與共同封裝光學方案已成為次世代運算與AI基礎架構的關鍵。Ayar Labs是我們重要的生態系夥伴，擁有堅實的產品藍圖，以及邁向商用規模量產的明確路徑，我們期待藉由與Ayar Labs的合作，帶來領先業界的光學方案，以支持我們日益成長的資料中心商機。\n\n隨著AI系統規模持續擴大，單一封裝的頻寬、傳輸距離與每位元所需能耗皆逼近電氣互連架構的實際極限。面對系統尺寸與電力密度持續上升，光學互連技術已成為業界突破傳統銅線限制、持續拓展高效能系統架構的方案。\n\nAyar Labs共同創辦人暨執行長Mark Wade表示，隨著客戶追求高頻寬、低延遲、長距離且高能效的通訊方案，採用光學賦能的AI架構逐漸成為主流。結合聯發科技業界領先的SerDes與ASIC設計能力，加上Ayar Labs在光學引擎設計與量產方面的專業，客戶得以充分釋放其xPU與交換器晶片的潛能。我們與聯發科技攜手推出的近封裝與共同封裝解決方案，能滿足頂尖晶片設計團隊在scale out、scale up與scale in上的需求。\n\n透過此次合作，Ayar Labs與聯發科技共同開發了一系列符合OCI-MSA規範的光學引擎，可對應不同的Scale-Up需求與晶片整合策略，包含近封裝光學（NPO）與共同封裝光學（CPO）。\n\n新創公司Ayar Lab與聯發科於台積電COUPE平台完成多款光學引擎設計定案矽光子技術研發。路透",
-      "Language": "zh"
     }
   ]
 }
